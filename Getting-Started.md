@@ -1,3 +1,14 @@
+## Install qcode from NPM
+
+Ensure NPM and Node.JS are installed, and run
+```sh
+npx @xr2/qcode@latest install
+```
+then
+```sh
+qcode
+```
+
 ## Run qcode from source
 
 Install Bun using the version pinned in the repository's [package.json](https://github.com/X-REVISION-2/qcode/blob/dev/package.json). Then clone the repository and start the terminal UI:
